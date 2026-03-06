@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>smallm - サポート</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
+        'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+      background: linear-gradient(135deg, #e8eaf6 0%, #e3f2fd 50%, #f3e5f5 100%);
+      color: #424242;
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .header h1 {
+      font-size: 28px;
+      color: #3949ab;
+      margin-bottom: 8px;
+    }
+    .header p {
+      font-size: 14px;
+      color: #888;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 16px;
+    }
+    .lang-switch a {
+      color: #3949ab;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .lang-switch a:hover { text-decoration: underline; }
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+    .card h2 {
+      font-size: 18px;
+      color: #3949ab;
+      margin-bottom: 16px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e8eaf6;
+    }
+    .faq-item { margin-bottom: 20px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q {
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 4px;
+    }
+    .faq-q::before {
+      content: "Q. ";
+      color: #3949ab;
+    }
+    .faq-a { padding-left: 24px; font-size: 14px; }
+    .faq-a::before {
+      content: "A. ";
+      color: #5c6bc0;
+      font-weight: bold;
+      margin-left: -24px;
+    }
+    .contact-email {
+      display: inline-block;
+      background: #e8eaf6;
+      color: #3949ab;
+      padding: 8px 20px;
+      border-radius: 24px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 8px;
+    }
+    .contact-email:hover {
+      background: #c5cae9;
+    }
+    .links {
+      text-align: center;
+      margin-top: 16px;
+    }
+    .links a {
+      color: #3949ab;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+    }
+    .links a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="en/">English</a>
+    </div>
+
+    <div class="header">
+      <h1>smallm</h1>
+      <p>スマホで動くオフラインAI</p>
+    </div>
+
+    <div class="card">
+      <h2>アプリについて</h2>
+      <p>
+        smallmは、スマートフォン上で完全オフラインで動作する
+        LLM（大規模言語モデル）アプリです。
+        すべてのAI処理はデバイス上で行われ、
+        データが外部に送信されることは一切ありません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>よくある質問</h2>
+
+      <div class="faq-item">
+        <p class="faq-q">モデルのダウンロードに失敗します</p>
+        <p class="faq-a">
+          安定したWi-Fi環境でダウンロードをお試しください。
+          モデルファイルは数百MBの容量があるため、
+          十分なストレージ空き容量があることもご確認ください。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">AIの回答が遅いです</p>
+        <p class="faq-a">
+          AIの処理速度はデバイスの性能に依存します。
+          より小さなモデル（Qwen3.5-0.8B等）を使用すると
+          応答速度が向上します。
+          また、バックグラウンドアプリを閉じることで
+          メモリを確保し、速度が改善する場合があります。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">インターネット接続は必要ですか？</p>
+        <p class="faq-a">
+          モデルの初回ダウンロード時のみインターネット接続が
+          必要です。ダウンロード後はすべての機能が
+          完全オフラインで利用できます。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">Pro版で何ができますか？</p>
+        <p class="faq-a">
+          Pro版（買い切り）では、より大きなモデルの利用、
+          RAG（ローカルドキュメント検索）、バッチ処理、
+          プロンプトテンプレート、ローカルAPIサーバーなどの
+          高度な機能をご利用いただけます。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">購入を復元するには？</p>
+        <p class="faq-a">
+          設定画面の「購入を復元する」ボタンをタップしてください。
+          同じApple ID / Googleアカウントでログインしていれば、
+          以前の購入が復元されます。
+        </p>
+      </div>
+
+      <div class="faq-item">
+        <p class="faq-q">チャット履歴やデータは安全ですか？</p>
+        <p class="faq-a">
+          すべてのデータはお使いの端末にのみ保存されます。
+          クラウドへのアップロードや外部送信は一切行いません。
+          アプリをアンインストールするとすべてのデータが削除されます。
+        </p>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>お問い合わせ</h2>
+      <p>
+        ご質問・ご要望・不具合のご報告がございましたら、
+        下記メールアドレスまでお気軽にご連絡ください。
+      </p>
+      <p style="text-align: center; margin-top: 12px;">
+        <a class="contact-email" href="mailto:develop@alternative.ne.jp">
+          develop@alternative.ne.jp
+        </a>
+      </p>
+    </div>
+
+    <div class="links">
+      <a href="privacy-policy.html">プライバシーポリシー</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2025 smallm. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>

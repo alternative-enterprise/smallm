@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>smallm - プライバシーポリシー</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans',
+        'Hiragino Kaku Gothic ProN', Meiryo, sans-serif;
+      background: linear-gradient(135deg, #e8eaf6 0%, #e3f2fd 50%, #f3e5f5 100%);
+      color: #424242;
+      min-height: 100vh;
+      line-height: 1.8;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+    .header h1 {
+      font-size: 24px;
+      color: #3949ab;
+      margin-bottom: 8px;
+    }
+    .lang-switch {
+      text-align: right;
+      margin-bottom: 16px;
+    }
+    .lang-switch a {
+      color: #3949ab;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .lang-switch a:hover { text-decoration: underline; }
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    }
+    .card h2 {
+      font-size: 16px;
+      color: #3949ab;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #e8eaf6;
+    }
+    .card p { margin-bottom: 12px; font-size: 14px; }
+    .card p:last-child { margin-bottom: 0; }
+    .card ul {
+      padding-left: 24px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+    .card ul:last-child { margin-bottom: 0; }
+    .card li { margin-bottom: 4px; }
+    .card a { color: #3949ab; }
+    .links {
+      text-align: center;
+      margin-top: 16px;
+    }
+    .links a {
+      color: #3949ab;
+      text-decoration: none;
+      margin: 0 12px;
+      font-size: 14px;
+    }
+    .links a:hover { text-decoration: underline; }
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 12px;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-switch">
+      <a href="en/privacy-policy.html">English</a>
+    </div>
+
+    <div class="header">
+      <h1>プライバシーポリシー</h1>
+    </div>
+
+    <div class="card">
+      <h2>はじめに</h2>
+      <p>
+        本プライバシーポリシーは、smallm（以下「本アプリ」）における
+        ユーザーの個人情報の取り扱いについて説明するものです。
+        本アプリをご利用いただくことで、本ポリシーに同意いただいたものとみなします。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>基本方針</h2>
+      <p>
+        本アプリはプライバシーを最優先に設計されています。
+        すべてのAI処理はお使いの端末上で完結し、
+        外部サーバーとの通信は一切行いません。
+        個人情報の収集、送信、共有は行いません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>収集しない情報</h2>
+      <p>本アプリは以下の情報を一切収集しません。</p>
+      <ul>
+        <li><strong>個人情報</strong> — 氏名、電話番号、メールアドレス等</li>
+        <li><strong>利用状況データ</strong> — アナリティクスやテレメトリ</li>
+        <li><strong>チャット内容</strong> — 会話やプロンプトの内容</li>
+        <li><strong>位置情報</strong> — GPSデータ等</li>
+        <li><strong>デバイス識別子</strong> — 広告IDやデバイスID</li>
+        <li><strong>ネットワーク経由のデータ送信</strong> — すべてのデータは端末内に留まります</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>端末上に保存する情報</h2>
+      <p>
+        本アプリは以下の情報をお使いの端末にのみ保存します。
+        これらの情報は外部サーバーに送信されることはありません。
+      </p>
+      <ul>
+        <li>チャット履歴・メッセージ</li>
+        <li>プロンプトテンプレート</li>
+        <li>アプリの設定</li>
+        <li>ダウンロードしたLLMモデルファイル</li>
+        <li>RAGドキュメントインデックス</li>
+      </ul>
+      <p>
+        これらのデータはローカルのSQLiteデータベースと
+        デバイスのファイルシステムに保存されます。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>ネットワークアクセス</h2>
+      <p>
+        本アプリの主要機能にネットワーク接続は不要です。
+        ネットワークを使用する機能は以下のみです。
+      </p>
+      <ul>
+        <li>
+          <strong>モデルダウンロード</strong> —
+          LLMモデルファイルの初回ダウンロード時のみ
+        </li>
+        <li>
+          <strong>アプリ内課金の検証</strong> —
+          Apple / Googleのストアが処理します
+        </li>
+        <li>
+          <strong>ローカルAPIサーバー</strong> —
+          localhost上でのみ動作し、ユーザーの操作で起動します
+        </li>
+      </ul>
+      <p>
+        当社のサーバーや第三者サービスへのデータ送信は行いません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>アプリ内課金</h2>
+      <p>
+        購入処理はApple App StoreまたはGoogle Play Storeが行います。
+        当社は決済情報を受け取ったり保存したりすることはありません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>第三者サービス</h2>
+      <p>
+        本アプリは、アナリティクス、広告、トラッキング等の
+        第三者サービスを一切使用していません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>お子様のプライバシー</h2>
+      <p>
+        本アプリは13歳未満のお子様を対象としたサービスではありません。
+        13歳未満のお子様から意図的に個人情報を収集することはありません。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>データの削除</h2>
+      <p>
+        設定画面からいつでもアプリデータを削除できます。
+        アプリをアンインストールすると、
+        端末上に保存されたすべてのデータが削除されます。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>プライバシーポリシーの変更</h2>
+      <p>
+        本ポリシーは必要に応じて改定されることがあります。
+        重要な変更がある場合は、アプリ内またはこのページでお知らせします。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>お問い合わせ</h2>
+      <p>
+        本ポリシーに関するご質問やご不明な点がございましたら、
+        下記までご連絡ください。
+      </p>
+      <p>
+        メール:
+        <a href="mailto:develop@alternative.ne.jp">develop@alternative.ne.jp</a>
+      </p>
+    </div>
+
+    <div class="card" style="text-align: center; font-size: 13px; color: #888;">
+      <p>施行日: 2025年3月6日</p>
+      <p>最終更新日: 2025年3月6日</p>
+    </div>
+
+    <div class="links">
+      <a href="index.html">サポートページに戻る</a>
+    </div>
+
+    <div class="footer">
+      <p>&copy; 2025 smallm. All rights reserved.</p>
+    </div>
+  </div>
+</body>
+</html>
